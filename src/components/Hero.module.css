@@ -120,9 +120,9 @@
   box-shadow: 0 4px 14px rgba(37,99,235,0.15);
 
   transition:
-    transform 0.2s,
-    box-shadow 0.2s,
-    background 0.2s;
+    transform 0.1s,
+    box-shadow 0.1s,
+    background 0.1s;
 }
 
 .btnPrimary:hover {
@@ -155,10 +155,10 @@
   gap: 0.5rem;
 
   transition:
-    transform 0.2s,
-    border-color 0.2s,
-    color 0.2s,
-    box-shadow 0.2s;
+    transform 0.1s,
+    border-color 0.1s,
+    color 0.1s,
+    box-shadow 0.1s;
 }
 
 .btnSecondary:hover {

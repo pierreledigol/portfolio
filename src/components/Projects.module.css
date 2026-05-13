@@ -25,19 +25,29 @@
   letter-spacing: -0.02em;
 }
 
-.list { display: flex; flex-direction: column; }
+.list {
+  display: flex;
+  flex-direction: column;
+}
 
+/* wrapper global de chaque projet */
 .projects {
   display: grid;
   grid-template-columns: 200px 1fr;
   gap: 2rem;
   padding: 2rem 0;
   border-bottom: 1px solid var(--border);
-  transition: padding-left 0.3s;
 }
-.projects:hover { padding-left: 0.75rem; }
-.projects:first-child { border-top: 1px solid var(--border); }
 
+.projects:first-child {
+  border-top: 1px solid var(--border);
+}
+
+.projects:hover .title {
+  color: var(--accent);
+}
+
+/* colonne gauche */
 .meta {
   display: flex;
   flex-direction: column;
@@ -65,7 +75,11 @@
   color: #444460;
 }
 
-.body {}
+/* contenu */
+.body {
+  display: flex;
+  flex-direction: column;
+}
 
 .title {
   font-family: var(--font-display);
@@ -75,7 +89,6 @@
   margin-bottom: 0.75rem;
   transition: color 0.2s;
 }
-.projects:hover .title { color: var(--accent); }
 
 .desc {
   font-size: 0.95rem;
@@ -86,7 +99,13 @@
   white-space: pre-line;
 }
 
-.tags { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+/* tags */
+.tags {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
 
 .tag {
   font-size: 0.72rem;
@@ -97,16 +116,11 @@
   color: var(--muted);
 }
 
-@keyframes linkPulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(0.8); }
-}
-
+/* links */
 .links {
   display: flex;
   gap: 0.75rem;
   flex-wrap: wrap;
-  margin-top: 1rem;
 }
 
 .link {
@@ -114,7 +128,7 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
 
-  color: var(--accent);
+  color: var(--muted);
   border-bottom: 1px solid var(--border);
   padding-bottom: 2px;
 
@@ -131,10 +145,7 @@
   height: 6px;
   border-radius: 50%;
   background: var(--accent);
-
-  display: inline-block;
-
-  animation: linkPulse 2s ease infinite;
+  flex-shrink: 0;
 }
 
 .link:hover {
@@ -142,8 +153,20 @@
   border-color: var(--accent);
 }
 
+/* responsive */
 @media (max-width: 768px) {
-  .section { padding: 4rem 1.5rem; }
-  .projects { grid-template-columns: 1fr; gap: 0.75rem; }
-  .meta { flex-direction: row; align-items: center; gap: 0.75rem; }
+  .section {
+    padding: 4rem 1.5rem;
+  }
+
+  .projects {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .meta {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+  }
 }

@@ -26,14 +26,11 @@ export default function Hero() {
         systems in industrial environments.
         </p>
         <div className={styles.cta}>
-          <a href="#projets" className={styles.btnPrimary}>See my projects</a>
+          <a href="#projects" className={styles.btnPrimary}>See my projects</a>
           <a href="#contact" className={styles.btnSecondary}>Contact me</a>
         </div>
       </div>
 
-      <div className={styles.badge}>
-        <span>Available</span>
-      </div>
     </section>
   )
 }

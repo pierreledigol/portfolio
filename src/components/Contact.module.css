@@ -57,11 +57,17 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--accent);
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 2px;
+  border: 1px solid var(--border);
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.6);
   transition: color 0.2s, border-color 0.2s;
 }
-.link:hover { color: var(--accent); border-color: var(--accent); }
+.link:hover { color: var(--accent); border-color: var(--accent);
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 24px rgba(37,99,235,0.12);
+}
 
 @media (max-width: 768px) {
   .section { padding: 4rem 1.5rem; }

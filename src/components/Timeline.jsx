@@ -1,4 +1,5 @@
 import styles from './Timeline.module.css'
+import Reveal from './Reveal'
 
 const items = [
   {
@@ -71,53 +72,55 @@ export default function Timeline() {
       </div>
       <div className={styles.timeline}>
         {items.map((item, i) => (
-          <div key={i} className={styles.item}>
-            <div className={styles.left}>
-              <span className={styles.period}>{item.period}</span>
-              <span className={`${styles.badge} ${item.type === 'exp' ? styles.exp : styles.edu}`}>
-                {item.type === 'exp' ? 'Experience' : 'Formation'}
-              </span>
-            </div>
-            <div className={styles.connector}>
-              <div className={styles.dot} />
-              {i < items.length - 1 && <div className={styles.line} />}
-            </div>
-            <div className={styles.right}>
-              <h3 className={styles.role}>{item.role}</h3>
-              <p className={styles.org}>{item.org}</p>
-              <div className={styles.desc}>
+          <Reveal key={i} >
+            <div className={styles.item}>
+              <div className={styles.left}>
+                <span className={styles.period}>{item.period}</span>
+                <span className={`${styles.badge} ${item.type === 'exp' ? styles.exp : styles.edu}`}>
+                  {item.type === 'exp' ? 'Experience' : 'Formation'}
+                </span>
+              </div>
+              <div className={styles.connector}>
+                <div className={styles.dot} />
+                {i < items.length - 1 && <div className={styles.line} />}
+              </div>
+              <div className={styles.right}>
+                <h3 className={styles.role}>{item.role}</h3>
+                <p className={styles.org}>{item.org}</p>
+                <div className={styles.desc}>
 
-                {typeof item.desc === 'string' ? (
+                  {typeof item.desc === 'string' ? (
 
-                  <p>
-                  {item.desc.split('*').map((part, index) =>
-                    index % 2 === 1
-                      ? <em key={index}>{part}</em>
-                      : part
+                    <p>
+                    {item.desc.split('*').map((part, index) =>
+                      index % 2 === 1
+                        ? <em key={index}>{part}</em>
+                        : part
+                    )}
+                    </p>
+
+                  ) : (
+
+                    item.desc.map((d, index) => (
+                      <div key={index} className={styles.block}>
+
+                        <p>
+                          <strong>{d.title}:</strong> {d.text}
+                        </p>
+
+                        <p className={styles.impact}>
+                          → {d.impact}
+                        </p>
+
+                      </div>
+                    ))
+
                   )}
-                  </p>
 
-                ) : (
-
-                  item.desc.map((d, index) => (
-                    <div key={index} className={styles.block}>
-
-                      <p>
-                        <strong>{d.title}:</strong> {d.text}
-                      </p>
-
-                      <p className={styles.impact}>
-                        → {d.impact}
-                      </p>
-
-                    </div>
-                  ))
-
-                )}
-
-                </div>
+                  </div>
+              </div>
             </div>
-          </div>
+          </Reveal>
         ))}
       </div>
     </section>

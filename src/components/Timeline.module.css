@@ -56,8 +56,8 @@
   align-self: flex-end;
 }
 
-.exp { background: rgba(232,255,77,0.08); color: var(--accent); }
-.edu { background: rgba(77,255,212,0.08); color: var(--accent2); }
+.exp { background: rgba(158, 175, 52, 0.08); color: var(--accent); }
+.edu { background: rgba(158, 175, 52, 0.08); color: var(--accent); }
 
 .connector {
   display: flex;
@@ -98,14 +98,14 @@
 
 .org {
   font-size: 0.85rem;
-  color: var(--accent2);
+  color: var(--accent);
   margin-bottom: 0.5rem;
   letter-spacing: 0.02em;
 }
 
 .desc {
   font-size: 0.92rem;
-  color: #a0a0b8;
+  color: var(--muted);
   line-height: 1.65;
   max-width: 480px;
   white-space: pre-line;
@@ -120,7 +120,7 @@
 
 .impact {
   margin-top: 0.3rem;
-  color: #c8c8d8;
+  color: var(--muted);
   font-style: italic;
 }
 

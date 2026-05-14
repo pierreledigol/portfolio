@@ -77,7 +77,7 @@ export default function Timeline() {
               <div className={styles.left}>
                 <span className={styles.period}>{item.period}</span>
                 <span className={`${styles.badge} ${item.type === 'exp' ? styles.exp : styles.edu}`}>
-                  {item.type === 'exp' ? 'Experience' : 'Formation'}
+                  {item.type === 'exp' ? 'Experience' : 'Education'}
                 </span>
               </div>
               <div className={styles.connector}>

@@ -13,8 +13,8 @@ export default function Contact() {
             <p className={styles.intro}>
               Open to opportunities
             </p>
-            <a href="mailto:pierre.ledigol@gmail.com" className={styles.email}>
-              pierre.ledigol@gmail.com
+            <a href="mailto:pierreledigol@gmail.com" className={styles.email}>
+              pierreledigol@gmail.com
             </a>
             <div className={styles.links}>
               <a href="https://www.linkedin.com/in/pierreledigol/" target="_blank" rel="noreferrer" className={styles.link}>
